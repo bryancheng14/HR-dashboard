@@ -1,2 +1,6 @@
-# HR-dashboard
-This is interactive Tableau Human Resource Dashboard to give managers a clear, actionable view of the workforce health. The Summary view highlights headcount, trends, departments and locations while the Details view offers a searchable and filterable employee table to drill into individual records.
+# Human Resource Dashboard
+Interactive Tableau dashboard showcasing HR KPIs, demographics, compensation analysis, and a filterable employee directory.
+Live interactive dashboard: https://public.tableau.com/app/profile/bryan.cheng7804/viz/HRDashboard_17626804985140/HRSummary
+
+![Overview screenshot](overview.png)
+![Details screenshot](details.png)
